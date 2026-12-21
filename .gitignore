@@ -1,0 +1,7 @@
+dist/
+schemas/gschemas.compiled
+*.zip
+*.pyc
+__pycache__/
+.env
+*.env

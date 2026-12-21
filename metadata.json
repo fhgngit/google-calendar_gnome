@@ -1,0 +1,8 @@
+{
+  "uuid": "calendar-week@local",
+  "name": "Calendar Week",
+  "description": "Agenda hebdomadaire compact pour GNOME, avec barre de l'heure actuelle",
+  "shell-version": ["46"],
+  "version": 3,
+  "settings-schema": "org.gnome.shell.extensions.calendar-week"
+}

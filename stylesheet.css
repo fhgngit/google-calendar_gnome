@@ -1,0 +1,171 @@
+/*
+ * Calendar Week — feuille de style.
+ *
+ * Les couleurs dépendantes des réglages (accent, fond, barre « maintenant »,
+ * couleurs d'événements) sont appliquées en ligne par extension.js.
+ * Ici : la mise en page et le thème sombre par défaut. Le thème clair est
+ * obtenu en ajoutant la classe .calendar-week-light sur la bulle ; les
+ * surfaces sont semi-transparentes pour s'adapter à n'importe quel fond.
+ */
+
+/* ===== Bouton de la barre supérieure ===== */
+.calendar-week-panel-btn { padding: 0 6px; spacing: 4px; }
+.calendar-week-panel-label { font-size: 9pt; font-weight: 600; }
+
+/* ===== Bulle ===== */
+.calendar-week-popup {
+    padding: 12px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    font-family: "Inter", "Cantarell", "Noto Sans", sans-serif;
+}
+
+/* ===== En-tête ===== */
+.calendar-week-header { min-height: 36px; spacing: 8px; padding: 2px 4px 10px; }
+.calendar-week-title-wrap { spacing: 8px; }
+.calendar-week-month { font-size: 13pt; font-weight: 600; color: #f3f4f6; }
+.calendar-week-badge {
+    font-size: 8.5pt; font-weight: 600; color: #d1d5db;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 7px; padding: 2px 7px;
+}
+
+.calendar-week-tabs { spacing: 4px; }
+.calendar-week-tab {
+    border-radius: 999px; padding: 5px 10px; font-size: 9pt;
+    background-color: rgba(255, 255, 255, 0.06); color: #d1d5db;
+}
+.calendar-week-tab:hover { background-color: rgba(255, 255, 255, 0.14); }
+.calendar-week-tab.active { font-weight: 600; }
+
+.calendar-week-nav {
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #f3f4f6; font-size: 10pt;
+}
+.calendar-week-nav:hover { background-color: rgba(255, 255, 255, 0.14); }
+.calendar-week-today { padding: 5px 12px; font-weight: 600; }
+.calendar-week-arrow { padding: 5px 11px; }
+.calendar-week-add { padding: 5px 11px; }
+.calendar-week-delete { padding: 3px 9px; border-color: rgba(239, 68, 68, 0.65); color: #fecaca; }
+
+/* ===== Formulaire d'ajout ===== */
+.calendar-week-add-form { spacing: 4px; padding: 0 4px 10px; }
+.calendar-week-input {
+    border-radius: 8px; padding: 5px 8px;
+    background-color: rgba(0, 0, 0, 0.3); color: #f3f4f6;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.calendar-week-form-error { font-size: 8.5pt; color: #f87171; padding-left: 4px; }
+
+/* ===== Zone défilante ===== */
+.calendar-week-scroll {
+    border-radius: 14px;
+    background-color: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.calendar-week-grid { padding: 8px 10px 12px; }
+
+/* ===== En-têtes de jours ===== */
+.calendar-week-headers { padding-bottom: 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
+.calendar-week-weekday { font-size: 8pt; font-weight: 600; color: #9ca3af; }
+.calendar-week-daynum {
+    font-size: 12pt; font-weight: 500; color: #e5e7eb;
+    padding: 2px 8px; border-radius: 999px;
+}
+.calendar-week-daynum.muted { color: rgba(255, 255, 255, 0.32); }
+
+/* ===== Ligne « toute la journée » ===== */
+.calendar-week-allday-wrap { padding: 4px 0 6px; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+.calendar-week-allday-label { font-size: 8pt; font-weight: 600; color: #9ca3af; padding-left: 4px; }
+
+/* ===== Grille horaire ===== */
+.calendar-week-body { padding-top: 4px; }
+.calendar-week-hour { font-size: 8pt; font-weight: 500; color: #9ca3af; }
+.calendar-week-hline, .calendar-week-vline { background-color: rgba(255, 255, 255, 0.08); }
+.calendar-week-hline-half { background-color: rgba(255, 255, 255, 0.035); }
+.calendar-week-col-weekend { background-color: rgba(128, 128, 128, 0.07); }
+
+/* ===== Événements ===== */
+.calendar-week-event {
+    border-radius: 7px; padding: 4px 6px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+.calendar-week-event:hover { border: 1px solid rgba(255, 255, 255, 0.8); }
+.calendar-week-event-allday { padding: 2px 8px; }
+.calendar-week-event-box { spacing: 2px; }
+.calendar-week-event-title { font-size: 8.3pt; font-weight: 600; }
+.calendar-week-event-time { font-size: 7.7pt; font-weight: 500; }
+.calendar-week-event-allday .calendar-week-event-title { text-align: center; }
+
+/* ===== Vue liste ===== */
+.calendar-week-list-day { font-size: 10pt; font-weight: 700; color: #e5e7eb; padding: 10px 2px 4px; }
+.calendar-week-list-item {
+    padding: 7px 10px; margin-bottom: 4px; border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.05); color: #e5e7eb;
+}
+.calendar-week-list-item:hover { background-color: rgba(255, 255, 255, 0.1); }
+.calendar-week-list-time { font-size: 9pt; color: #9ca3af; min-width: 96px; }
+
+/* ===== Vue mois ===== */
+.calendar-week-month-row { border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+.calendar-week-month-cell { min-height: 92px; padding: 6px; border-right: 1px solid rgba(255, 255, 255, 0.07); spacing: 3px; }
+.calendar-week-month-pill { border-radius: 6px; padding: 2px 6px; font-size: 8pt; font-weight: 600; }
+.calendar-week-more { font-size: 8pt; color: #9ca3af; padding: 0 4px; }
+.calendar-week-more:hover { color: #f3f4f6; }
+
+/* ===== Statut et détails ===== */
+.calendar-week-status { padding: 24px; font-size: 10pt; color: #9ca3af; }
+.calendar-week-details {
+    margin-top: 8px; padding: 9px 12px; border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    spacing: 3px;
+}
+.calendar-week-detail-top { spacing: 8px; }
+.calendar-week-detail-title { font-size: 10.5pt; font-weight: 700; color: #f9fafb; }
+.calendar-week-detail-text { font-size: 9pt; color: #d1d5db; }
+.calendar-week-detail-muted { font-size: 8pt; color: #9ca3af; }
+
+/* ================================================================== */
+/* Thème clair                                                         */
+/* ================================================================== */
+.calendar-week-light { border: 1px solid rgba(0, 0, 0, 0.12); }
+.calendar-week-light .calendar-week-month,
+.calendar-week-light .calendar-week-detail-title { color: #111827; }
+.calendar-week-light .calendar-week-badge { color: #374151; background-color: rgba(0, 0, 0, 0.06); border-color: rgba(0, 0, 0, 0.12); }
+.calendar-week-light .calendar-week-tab { background-color: rgba(0, 0, 0, 0.06); color: #374151; }
+.calendar-week-light .calendar-week-tab:hover { background-color: rgba(0, 0, 0, 0.12); }
+.calendar-week-light .calendar-week-nav { color: #111827; background-color: rgba(0, 0, 0, 0.05); border-color: rgba(0, 0, 0, 0.16); }
+.calendar-week-light .calendar-week-nav:hover { background-color: rgba(0, 0, 0, 0.12); }
+.calendar-week-light .calendar-week-delete { color: #b91c1c; }
+.calendar-week-light .calendar-week-input { background-color: rgba(0, 0, 0, 0.05); color: #111827; border-color: rgba(0, 0, 0, 0.18); }
+.calendar-week-light .calendar-week-form-error { color: #b91c1c; }
+.calendar-week-light .calendar-week-scroll { background-color: rgba(0, 0, 0, 0.035); border-color: rgba(0, 0, 0, 0.1); }
+.calendar-week-light .calendar-week-headers,
+.calendar-week-light .calendar-week-allday-wrap { border-bottom-color: rgba(0, 0, 0, 0.12); }
+.calendar-week-light .calendar-week-weekday,
+.calendar-week-light .calendar-week-allday-label,
+.calendar-week-light .calendar-week-hour,
+.calendar-week-light .calendar-week-more,
+.calendar-week-light .calendar-week-list-time,
+.calendar-week-light .calendar-week-status,
+.calendar-week-light .calendar-week-detail-muted { color: #6b7280; }
+.calendar-week-light .calendar-week-daynum,
+.calendar-week-light .calendar-week-list-day,
+.calendar-week-light .calendar-week-list-item { color: #1f2937; }
+.calendar-week-light .calendar-week-daynum.muted { color: rgba(0, 0, 0, 0.3); }
+.calendar-week-light .calendar-week-hline,
+.calendar-week-light .calendar-week-vline { background-color: rgba(0, 0, 0, 0.1); }
+.calendar-week-light .calendar-week-hline-half { background-color: rgba(0, 0, 0, 0.045); }
+.calendar-week-light .calendar-week-list-item { background-color: rgba(0, 0, 0, 0.04); }
+.calendar-week-light .calendar-week-list-item:hover { background-color: rgba(0, 0, 0, 0.09); }
+.calendar-week-light .calendar-week-month-row { border-bottom-color: rgba(0, 0, 0, 0.1); }
+.calendar-week-light .calendar-week-month-cell { border-right-color: rgba(0, 0, 0, 0.08); }
+.calendar-week-light .calendar-week-more:hover { color: #111827; }
+.calendar-week-light .calendar-week-details { background-color: rgba(0, 0, 0, 0.04); border-color: rgba(0, 0, 0, 0.1); }
+.calendar-week-light .calendar-week-detail-text { color: #374151; }
+.calendar-week-light .calendar-week-event { border-color: rgba(0, 0, 0, 0.18); box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2); }
